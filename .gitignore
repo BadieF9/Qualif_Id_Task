@@ -1,0 +1,63 @@
+### Dependencies and Outputs
+# Node.js dependencies
+node_modules
+# pnpm files
+.pnpm-store
+.pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+out/
+coverage/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+### Turborepo and Caching
+.turbo/
+# Remote cache artifacts (if used)
+.cache/
+
+### Next.js (Frontend - apps/web)
+# Next.js build output directory
+.next/
+
+### NestJS (Backend - apps/api)
+# NestJS build output directory (often inside apps/api/dist)
+# The `dist/` rule above often covers this, but keep it explicit if needed.
+
+### Package Manager Specific
+# npm
+npm-debug.log*
+yarn-error.log*
+# yarn
+.yarn/
+# pnpm
+.pnp
+.pnp.js
+
+### Database / ORM
+# Prisma Migration files (only schema/client/seed should be tracked)
+prisma/migrations/
+
+### Editor/IDE Artifacts
+# VS Code
+.vscode/
+# IntelliJ/Webstorm (JetBrains IDEs)
+.idea/
+# Vim/Nano
+*.swp
+*.swo
+*~
+
+### OS Specific
+.DS_Store
+Thumbs.db
+
+### Deployment
+# Vercel deployment folder
+.vercel/
